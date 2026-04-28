@@ -1,0 +1,19 @@
+name: My First CI
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print message
+        run: echo "Hello from CI"
+
+      - name: Show files
+        run: ls -la
+
+      - name: Show current directory
+        run: pwd
